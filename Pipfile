@@ -5,13 +5,10 @@ name = "pypi"
 
 [packages]
 flask = "*"
-flask-sqlalchemy = "*"
 flask-restful = "*"
-sqlalchemy-serializer = "*"
+flask-sqlalchemy = "*"
 flask-migrate = "*"
-
-[dev-packages]
+gunicorn = "*"
 
 [requires]
 python_version = "3.8"
-python_full_version = "3.8.13"
